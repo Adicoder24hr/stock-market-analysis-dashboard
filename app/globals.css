@@ -20,7 +20,48 @@
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
+  background-color: white;
   font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Modern Dashboard Extras */
+.glass {
+  background: rgba(15, 23, 42, 0.65);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(148, 163, 184, 0.1);
+}
+
+.stock-tab {
+  transition: all 0.2s cubic-bezier(0.4, 0.0, 0.2, 1);
+}
+
+.stock-tab:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 15px -3px rgb(59 130 246 / 0.3);
+}
+
+.stock-tab.active {
+  background-color: rgb(29 78 216);
+  color: white;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.5);
+}
+
+.timeframe-btn {
+  transition: all 0.15s ease;
+}
+
+.timeframe-btn:hover {
+  background-color: rgb(51 65 85);
+  transform: scale(1.05);
+}
+
+.timeframe-btn.active {
+  background-color: rgb(29 78 216);
+  color: white;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.4);
+}
+
+/* Hide scrollbar for stock tabs */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
 }
