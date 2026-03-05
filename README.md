@@ -1,36 +1,126 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# 📈 Indian Stock Market Analysis Dashboard
 
-## Getting Started
+Overview
 
-First, run the development server:
+This project is an "Indian Stock Market Analysis Dashboard" built as part of the "Full Stack Technical Assignment".
+The dashboard allows users to analyze NSE-listed stocks through interactive charts and technical indicators.
 
-```bash
+The application fetches real-time historical market data and visualizes it using candlestick charts along with additional indicators to help analyze market trends.
+
+---
+
+ 🌐 Live Demo
+
+Live Application:
+https://stock-market-analysis-dashboard.vercel.app/
+
+---
+
+📂 GitHub Repository
+
+https://github.com/Adicoder24hr/stock-market-analysis-dashboard
+
+---
+
+✨ Features
+
+Core Features (Assignment Requirements)
+
+* Select from **5 NSE stocks**
+* Interactive **candlestick chart**
+* **Timeframe selection** (1 Month, 3 Months, 6 Months, 1 Year)
+* **Trend analysis** (Bullish / Bearish)
+* **Support and resistance levels**
+* Interactive dashboard UI
+
+---
+
+🚀 Additional Features (Beyond Requirements)
+
+To enhance the dashboard functionality, the following features were implemented:
+
+* Moving Average indicator**
+* RSI (Relative Strength Index) indicator**
+* Responsive dashboard UI**
+* Clean modular architecture using reusable components
+
+---
+
+📊 Selected Stocks
+
+To ensure sector diversity, the following NSE stocks were chosen:
+
+| Stock               | Sector                 |
+| ------------------- | ---------------------- |
+| Reliance Industries | Energy                 |
+| HDFC Bank           | Banking                |
+| Infosys             | Information Technology |
+| ITC                 | FMCG                   |
+| Sun Pharma          | Pharmaceuticals        |
+
+---
+
+🛠 Tech Stack
+
+Frontend
+
+* Next.js
+* React
+* TailwindCSS
+
+Charting
+
+* TradingView **Lightweight Charts**
+
+Data Source
+
+* Yahoo Finance API
+
+Deployment
+
+* Vercel
+
+---
+
+Components
+
+* StockSelector** → choose stock symbol
+* StockChart** → candlestick chart + moving average
+* TrendAnalysis** → identifies bullish/bearish trend
+* SupportResistance** → calculates key price levels
+* RSIChart** → RSI indicator visualization
+
+Utilities
+
+* Trend calculation
+* Support/Resistance detection
+* RSI calculation
+
+---
+
+⚙️ Installation
+
+Clone the repository:
+
+bash
+git clone https://github.com/Adicoder24hr/stock-market-analysis-dashboard
+
+Install dependencies:
+
+bash
+npm install
+
+Run development server:
+
+bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open:
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+http://localhost:3000
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+👨‍💻 Author
 
-## Learn More
+Aditya Bhalerao
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Full Stack Developer
