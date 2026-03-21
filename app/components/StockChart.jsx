@@ -11,6 +11,7 @@ export default function StockChart({ data }) {
 
   useEffect(() => {
     if (!mounted || !data || data.length === 0) return;
+    console.log("data: ", data);
 
     const chart = createChart(chartContainerRef.current, {
       width: chartContainerRef.current.clientWidth,
@@ -37,12 +38,15 @@ export default function StockChart({ data }) {
     });
 
     const formattedData = data.map((item) => ({
-      time: item.date.split("T")[0],
+      time: Math.floor(new Date(item.date).getTime() / 1000),
       open: item.open,
       high: item.high,
       low: item.low,
       close: item.close,
-    }));
+    })).filter((item, index, self)=>
+        index === self.findIndex(d => d.time === item.time)
+    )
+    .sort((a,b)=> a.item - b.item);
 
     const maData = formattedData.map((item, i, arr) => {
       if (i < 10) return null;

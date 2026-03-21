@@ -35,6 +35,9 @@ export async function GET(req) {
         period1.setFullYear(period1.getFullYear() - 1);
         break;
 
+      // case "5y":
+      //   period1.setFullYear(period1.getFullYear() - 5);
+
       default:
         period1.setMonth(period1.getMonth() - 6);
     }
